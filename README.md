@@ -288,9 +288,6 @@ For Docker deployment, use the Docker Compose instructions above.
 
 ## 📸 Screenshots
 
-Add screenshots of your actual application here:
-
-## 📸 Project Screenshots
 
 ## 📸 Project Screenshots
 
@@ -311,16 +308,19 @@ Add screenshots of your actual application here:
 
 ## 🚀 Future Improvements
 
-- Integration with a reliable live railway data source.
-- Expanded automated testing for ETL components.
-- Cloud deployment.
-- Advanced pipeline monitoring and alerting.
-- Improved data quality reporting.
+Integration with a reliable live railway data source.
 
-## 🎯 Project Objective
+Expanded automated testing for ETL components.
+
+Cloud deployment.
+
+Advanced pipeline monitoring and alerting.
+
+Improved data quality reporting.
+
+🎯 Project Objective
 
 The objective of this project is to demonstrate practical Data Engineering concepts, including ETL development, data quality management, relational database design, SQL analytics, workflow automation, containerization, and backend application development.
 
----
 
-**Disclaimer:** This project uses sample railway data for demonstration and educational purposes. Diversion details and detected reasons should not be treated as verified live railway information.
+Disclaimer: This project uses sample railway data for demonstration and educational purposes. Diversion details and detected reasons should not be treated as verified live railway information.
