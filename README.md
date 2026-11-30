@@ -290,11 +290,24 @@ For Docker deployment, use the Docker Compose instructions above.
 
 Add screenshots of your actual application here:
 
-1. Main Dashboard
-2. Train Diversion Checker
-3. Journey Impact Analysis
-4. Analytics Dashboard
-5. Pipeline Monitoring
+## 📸 Project Screenshots
+
+## 📸 Project Screenshots
+
+| Main Dashboard |
+|:---:|
+| ![Dashboard](screenshots/1Dashboard.png) | 
+
+|  Train Diversion Result  |  Train Diversion Result |
+|:---:|:---:|
+| ![Diversion](screenshots/2diversion_result1.png) | ![Diversion2](screenshots/3diversion_result2.png) |
+
+|Analytics |Analytics2 |
+|:---:|:---:|
+| ![Analytics](screenshots/4analytics.png) | ![Analytics](screenshots/5analytics2.png) |
+| Pipeline |
+|:---:|
+| ![Pipeline Monitor](screenshots/6pipeline_monitor.png) | 
 
 ## 🚀 Future Improvements
 
