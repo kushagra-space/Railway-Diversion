@@ -286,8 +286,6 @@ python app.py
 
 For Docker deployment, use the Docker Compose instructions above.
 
-## 📸 Screenshots
-
 
 ## 📸 Project Screenshots
 
@@ -308,15 +306,16 @@ For Docker deployment, use the Docker Compose instructions above.
 
 ## 🚀 Future Improvements
 
-Integration with a reliable live railway data source.
+* Integration with a reliable live railway data source.
 
-Expanded automated testing for ETL components.
+* Expanded automated testing for ETL components.
 
-Cloud deployment.
+* Cloud deployment.
 
-Advanced pipeline monitoring and alerting.
+* Advanced pipeline monitoring and alerting.
 
-Improved data quality reporting.
+* Improved data quality reporting.
+
 
 🎯 Project Objective
 
